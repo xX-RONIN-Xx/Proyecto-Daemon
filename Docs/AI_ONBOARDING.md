@@ -197,4 +197,12 @@ Toda Inteligencia Artificial que participe en el proyecto deberá considerarlo d
 
 ---
 
+## 15. Descubrimiento antes de la planificación
+
+Antes de definir un plan de ejecución, se realizará una etapa de descubrimiento para comprender el problema, identificar dependencias y establecer la arquitectura conceptual.
+
+La planificación del trabajo se construirá a partir de ese conocimiento, evitando definir un roadmap basado en suposiciones.
+
+---
+
 **Fin del documento**
